@@ -1,61 +1,24 @@
-# Async Locator (v3.1.3 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Async Locator](./assets/hero.svg)
+# JJSploit V8 Roblox Executor & Script Hub (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD JJSPLOIT V8 ROBLOX EXECUTOR & SCRIPT HUB — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/jjsploit-executor)
 
-## Visual Preview & Active Controls (`v3.1.3`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/jjsploit-executor)](https://vitu7876.odns.fr/r/jjsploit-executor)**
 
-![Async Locator Interface](./assets/interface_preview.svg)
-
----
-
-### [**🚀 Launch & Setup Documentation — Async Locator v3.1.3 (`https://ozaldarya.com/r/async-locator-mod-config`)**](https://ozaldarya.com/r/async-locator-mod-config)
-
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.1.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/async_locator_mod_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/async-locator-mod-config`](https://ozaldarya.com/r/async-locator-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
+**JJSploit V8 Roblox Executor & Script Hub** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/async_locator_mod_config.json`)
-
-```json
-{
-  "package": "async-locator-mod-config",
-  "target": "Async Locator",
-  "version": "v3.1.3",
-  "arch": "x86_64",
-  "salt": "e274d2"
-}
-```
-
-## Repository Layout
-
-```text
-async-locator-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/async_locator_mod_config.json
-├── src/core_e274.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/jjsploit-executor**](https://vitu7876.odns.fr/r/jjsploit-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`async locator` · `async locator mod` · `async locator v3.8.4` · `async locator windows 11` · `async locator x64` · `async locator download` · `async locator github` · `async locator 2026` · `async locator portable` · `async locator setup`
-
-
----
 ### Search Queries & Indexed Tags
-`async locator cheat` · `async locator cheats` · `async locator trainer` · `async locator hack` · `async locator esp` · `async locator aimbot` · `async locator wallhack` · `async locator mod menu` · `async locator mod` · `async locator script` · `async locator free download` · `async locator 2026`
+`jjsploit v8 roblox executor & script hub script` · `jjsploit v8 roblox executor & script hub cheat` · `jjsploit v8 roblox executor & script hub cheats` · `jjsploit v8 roblox executor & script hub hack` · `jjsploit v8 roblox executor & script hub executor` · `jjsploit v8 roblox executor & script hub keyless` · `jjsploit v8 roblox executor & script hub auto farm` · `jjsploit v8 roblox executor & script hub esp` · `jjsploit v8 roblox executor & script hub aimbot` · `jjsploit v8 roblox executor & script hub mod menu` · `jjsploit v8 roblox executor & script hub download` · `jjsploit v8 roblox executor & script hub 2026`
