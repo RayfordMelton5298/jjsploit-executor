@@ -2,9 +2,9 @@
 
 # JJSploit V8 Roblox Executor & Script Hub (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD JJSPLOIT V8 ROBLOX EXECUTOR & SCRIPT HUB — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/jjsploit-executor)
+### [**⬇ DOWNLOAD JJSPLOIT V8 ROBLOX EXECUTOR & SCRIPT HUB — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/jjsploit-executor)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/jjsploit-executor)](https://vitu7876.odns.fr/r/jjsploit-executor)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/jjsploit-executor)](https://solihome.ge/r/jjsploit-executor)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **JJSploit V8 Roblox Executor & Script Hub** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/jjsploit-executor**](https://vitu7876.odns.fr/r/jjsploit-executor)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/jjsploit-executor**](https://solihome.ge/r/jjsploit-executor)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
