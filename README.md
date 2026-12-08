@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Async Locator v3.1.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Async Locator v3.1.3 (`https://ozaldarya.com/r/async-locator-mod-config`)**](https://ozaldarya.com/r/async-locator-mod-config)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/async_locator_mod_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/async-locator-mod-config`](https://ozaldarya.com/r/async-locator-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ async-locator-mod-config/
 ## Category Tags & Keywords
 
 `async locator` · `async locator mod` · `async locator v3.8.4` · `async locator windows 11` · `async locator x64` · `async locator download` · `async locator github` · `async locator 2026` · `async locator portable` · `async locator setup`
+
+
+---
+### Search Queries & Indexed Tags
+`async locator cheat` · `async locator cheats` · `async locator trainer` · `async locator hack` · `async locator esp` · `async locator aimbot` · `async locator wallhack` · `async locator mod menu` · `async locator mod` · `async locator script` · `async locator free download` · `async locator 2026`
